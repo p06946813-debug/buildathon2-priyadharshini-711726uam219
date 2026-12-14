@@ -35,9 +35,8 @@ def home():
 # TODO 4 (extra): add /cube/<int:n> that shows n × n × n.
 #   Then try /square/hello in the browser. What happens, and why?
 # Go into the exercise folder (from the main repo folder), then start the server
-cd practice/flask/f2_square
-python app.py
-
-
+@app.route("/apples/<int:count>")
+def apples(count):
+    return f"<h1>You picked {count} apples!</h1>"
 if __name__ == "__main__":
     app.run(debug=True, port=8000)
