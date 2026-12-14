@@ -1,1 +1,13 @@
-streamlit
+import streamlit as st
+
+st.title("🚌 BusBuddy AI")
+st.subheader("Smart Bus Tracking Assistant")
+
+start = st.text_input("Starting Point")
+destination = st.text_input("Destination")
+
+if st.button("Search Bus"):
+    if start and destination:
+        st.success(f"Searching buses from {start} to {destination}")
+    else:
+        st.warning("Please enter both locations.")
